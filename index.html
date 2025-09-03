@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Africa Future Leaders Certificate</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Mobile-First Header -->
+    <header class="mobile-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="assets/logo.png" alt="Africa Future Leaders Logo" class="header-logo">
+            </div>
+            <div class="header-action">
+                <a href="https://www.selfany.com/goXA1U" target="_blank" class="award-btn">Get Award</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section - Certificate Search -->
+    <section class="hero-section">
+        <div class="hero-background" id="hero-bg"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="congratulations">Congratulations</span>
+                    <span class="main-title">Africa Future Leader</span>
+                </h1>
+                <p class="hero-subtitle">Verify Your Email to Access Your Certificate</p>
+                
+                <!-- Email Verification Section -->
+                <div class="email-verification-wrapper">
+                    <div class="email-verification-container">
+                        <input type="email" id="emailVerificationInput" placeholder="Enter your registered email address..." class="email-verification-field">
+                        <button id="verifyEmailBtn" class="verify-email-btn" onclick="verifyEmailForSearch()">Verify</button>
+                    </div>
+                    <div id="emailVerificationMessage" class="verification-message"></div>
+                </div>
+
+                <!-- Search Section (Initially Disabled) -->
+                <div class="search-wrapper" id="searchWrapper">
+                    <div class="search-container">
+                        <input type="text" id="searchInput" placeholder="Enter your full name..." class="search-field" disabled>
+                        <span class="search-icon">🔍</span>
+                    </div>
+                    <div id="searchResults" class="results-container"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project 100 Scholarship - Street to Classroom -->
+    <section class="project100-section">
+        <div class="project100-container">
+            <div class="project100-image">
+                <img src="assets/project100schorlaship1.jpg" alt="Project 100 Scholarship" class="scholarship-image">
+            </div>
+            <div class="project100-content">
+                <h2 class="project100-title">Project 100 Scholarship</h2>
+                <h3 class="project100-mission">From Street to Classroom</h3>
+                <p class="project100-description">
+                    Transforming lives by taking young people from the streets back to school. 
+                    Project 100 is our mission to provide educational opportunities and build 
+                    brighter futures for Africa's youth.
+                </p>
+                <p class="project100-impact">
+                    Every scholarship changes a life. Every life transforms a community. 
+                    Join us in building Africa's educational future, one young leader at a time.
+                </p>
+                <div class="cta-section">
+                    <a href="project100.html" class="join-btn">
+                        <span class="btn-icon">📚</span>
+                        Learn More
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificate Dispatch Section -->
+    <section class="dispatch-section">
+        <div class="dispatch-container">
+            <div class="section-header">
+                <h2 class="section-title">Africa Future Leader Award 2025</h2>
+                <p class="section-subtitle">Get your official certificate delivered anywhere in the world</p>
+            </div>
+            
+            <div class="dispatch-grid">
+                <div class="dispatch-item">
+                    <div class="dispatch-icon">🌍</div>
+                    <h3>Global Delivery</h3>
+                    <p>Worldwide shipping to any location</p>
+                </div>
+                <div class="dispatch-item">
+                    <div class="dispatch-icon">🏆</div>
+                    <h3>Africa Future Leader 2025</h3>
+                    <p>Get your award for recognition as Africa Future Leader 2025, from our partners at One Young World, Learning Planet Institute Paris. <strong>Deadline ends soon!</strong></p>
+                </div>
+                <div class="dispatch-item">
+                    <div class="dispatch-icon">⚡</div>
+                    <h3>Fast Processing</h3>
+                    <p>Dispatched within 2-3 business days</p>
+                </div>
+            </div>
+            
+            <div class="dispatch-cta">
+                <a href="https://www.selfany.com/goXA1U" target="_blank" class="dispatch-btn">
+                    <span class="btn-icon">🏆</span>
+                    Get Award
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="assets/logo.png" alt="Africa Future Leaders Logo" class="footer-logo-img">
+            </div>
+            <p class="footer-text">&copy; 2025 Africa Future Leaders. Empowering tomorrow's leaders today.</p>
+        </div>
+    </footer>
+
+    <script src="certificates.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

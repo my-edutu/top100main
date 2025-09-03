@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Email Debug</title>
+</head>
+<body>
+    <h1>Email Verification Debug</h1>
+    <button onclick="testEmailLoading()">Test Email Loading</button>
+    <div id="results"></div>
+    
+    <script>
+    async function testEmailLoading() {
+        const resultsDiv = document.getElementById('results');
+        resultsDiv.innerHTML = '<p>Testing email loading...</p>';
+        
+        try {
+            console.log('Attempting to fetch assets/emails.txt...');
+            const response = await fetch('assets/emails.txt');
+            console.log('Response status:', response.status);
+            console.log('Response ok:', response.ok);
+            
+            if (!response.ok) {
+                throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+            }
+            
+            const emailText = await response.text();
+            console.log('Raw email text:', JSON.stringify(emailText));
+            
+            const emails = emailText
+                .split('\n')
+                .map(email => email.trim().toLowerCase())
+                .filter(email => email && email.includes('@'));
+            
+            console.log('Processed emails:', emails);
+            
+            resultsDiv.innerHTML = `
+                <p><strong>Success!</strong></p>
+                <p>Response Status: ${response.status}</p>
+                <p>Raw Text: <code>${emailText}</code></p>
+                <p>Processed Emails: ${emails.join(', ')}</p>
+                <p>Email Count: ${emails.length}</p>
+            `;
+        } catch (error) {
+            console.error('Email loading failed:', error);
+            resultsDiv.innerHTML = `
+                <p><strong>Error:</strong> ${error.message}</p>
+                <p>Check browser console for details</p>
+            `;
+        }
+    }
+    </script>
+</body>
+</html>
